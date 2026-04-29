@@ -1,0 +1,8 @@
+srcs/.env
+secrets/
+
+.DS_Store
+Thumbs.db
+
+data/
+*/data/
