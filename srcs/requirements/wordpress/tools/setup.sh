@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# Wait for MariaDB to be ready (max 60 seconds)
+
 for i in $(seq 1 60); do
     if mariadb -h mariadb -u "$SQL_USER" -p"$(cat /run/secrets/db_password)" -e "SELECT 1;" &>/dev/null; then
         break
