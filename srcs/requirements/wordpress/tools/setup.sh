@@ -41,4 +41,4 @@ if [ ! -f /var/www/wordpress/wp-config.php ]; then
 
 fi
 
-exec /usr/sbin/php-fpm7.4 -F
+exec /usr/sbin/php-fpm8.2 -F
